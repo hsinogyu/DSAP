@@ -18,7 +18,7 @@ void process(int k) {
     }
 
     for (int i = 0; i < N; i++) {
-        if (i + 1 >= ans[k - 1]) {
+        if (k == 0 ||i + 1 >= ans[k - 1]) {
             ans[k] = i + 1;
             process(k + 1);
         }

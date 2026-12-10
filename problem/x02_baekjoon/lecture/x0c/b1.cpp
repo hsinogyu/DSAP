@@ -22,7 +22,7 @@ void process(int k) {
     }
 
     for (int i = 0; i < N; i++) {
-        if (vis[i] != 1 && i + 1 > ans[k -1]) {
+        if (vis[i] != 1 && (k == 0 || i + 1 > ans[k -1])) {
             vis[i] = 1;
             ans[k] = i + 1;
 
