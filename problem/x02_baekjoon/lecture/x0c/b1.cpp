@@ -7,7 +7,7 @@ int vis[8];
 
 void init() {
     cin >> N >> M;
-    for (int i = 0; i < M; i++) {
+    for (int i = 0; i < N; i++) {
         vis[i] = 0;
     }
 }
